@@ -1,60 +1,36 @@
-# Naik's Traditional Foods Website
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-A modern, mobile-friendly website for a small, local Indian food store. The website features a warm, inviting design with earthy tones and cultural elements that reflect Indian heritage.
+## Getting Started
 
-## Features
+First, run the development server:
 
-- Responsive design that works on all devices (desktop, tablet, mobile)
-- Clean and modern UI with traditional Indian design elements
-- Product filtering by category
-- Testimonial slider
-- Contact form
-- Support for Hindi text with appropriate font
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
 
-## Sections
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-1. **Home**: Welcoming banner with high-quality images and call-to-action
-2. **About Us**: Story about the store's origins, values, and commitment to quality
-3. **Products**: Categorized display of items (Snacks, Spices, Grains, Pickles)
-4. **Testimonials**: Customer reviews and quotes
-5. **Contact**: Store information and contact form
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-## Technologies Used
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-- HTML5
-- CSS3 (with responsive design)
-- JavaScript (vanilla)
-- Font Awesome for icons
-- Google Fonts
+## Learn More
 
-## How to Use
+To learn more about Next.js, take a look at the following resources:
 
-1. Clone or download this repository
-2. Open `index.html` in your web browser to view the website locally
-3. Customize the content, images, and styling as needed
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-## Deployment to GitHub Pages
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-1. Create a new GitHub repository
-2. Push this code to your repository
-3. Go to Settings > Pages
-4. Select the main branch as the source
-5. Click Save
-6. Your website will be published at `https://yourusername.github.io/repository-name/`
+## Deploy on Vercel
 
-## Customization
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-- Replace the placeholder images in the `images` folder with actual store and product images
-- Update the store information in the contact section
-- Modify the color scheme in `css/style.css` by changing the CSS variables in the `:root` selector
-- Add or remove products as needed
-
-## Credits
-
-- Fonts: Google Fonts (Poppins, Tiro Devanagari Hindi)
-- Icons: Font Awesome
-- SVG Patterns: Custom-designed for this project
-
-## License
-
-This project is available for personal and commercial use.
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
